@@ -11,3 +11,6 @@ wheels/
 
 # Type checking
 .mypy_cache/
+
+# Secrets
+.streamlit/secrets.toml
